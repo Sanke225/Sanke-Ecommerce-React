@@ -1,0 +1,116 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* 
+/* Style background */
+.background-hero1 {
+    background: url(/public/hero1.webp);
+    width: 100%;
+    height: 60vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-items: center;
+    opacity: 0.9;
+}
+
+.background-hero2 {
+    background: url(/public/hero2.webp);
+    width: 100%;
+    height: 60vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-items: center;
+    opacity: 0.9;
+}
+
+.background-hero3 {
+    background: url(/public/hero3.webp);
+    width: 100%;
+    height: 60vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-items: center;
+    opacity: 0.9;
+}
+
+.background-hero-Apropos {
+    background: url(/public/hero2.webp);
+    width: 100%;
+    height: 40vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-items: center;
+    opacity: 0.8;
+}
+
+.background-contact {
+    background: url(/public/hero3.webp);
+    width: 100%;
+    height: 40vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-items: center;
+    opacity: 0.8;
+}
+
+.background-newsletter {
+    background: url(/public/store2.jpeg);
+    width: 100%;
+    height: 40vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-items: center;
+    opacity: 0.8;
+}
+
+.background-boutique {
+    background: url(/public/hero1.webp);
+    width: 100%;
+    height: 40vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-items: center;
+    opacity: 0.8;
+}
+
+.background-details {
+    background: url(/public/hero1.webp);
+    width: 100%;
+    height: 10vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-items: center;
+    opacity: 0.8;
+}
+
+.page-details {
+    text-align: center;
+}
+
+.grand-bg {
+    background: url(/public/hero-bgGrand.jpeg);
+    width: 100%;
+    height: 80vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-items: center;
+    
+}
